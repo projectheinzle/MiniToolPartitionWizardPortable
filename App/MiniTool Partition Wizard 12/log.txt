@@ -1,0 +1,849 @@
+=====================================================================================
+2025-03-05 20:52:25:564 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-03-05 20:52:25:564 => [                                                    main.cpp, 00125] => System is server:No
+2025-03-05 20:52:25:564 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-03-05 20:52:25:564 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-03-05 20:52:25:603 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-03-05 20:52:25:605 => [                                                 idriver.cpp, 00378] => OpenService failed!  Error = 1060 
+
+2025-03-05 20:52:25:605 => [                                                 idriver.cpp, 00700] => Failed to call ManageDriver(DRIVER_FUNC_START)
+2025-03-05 20:52:25:605 => [                                                 idriver.cpp, 00455] => OpenService failed!  Error = 1060 
+
+2025-03-05 20:52:25:605 => [                                                 idriver.cpp, 00311] => OpenService failed!  Error = 1060 
+
+2025-03-05 20:52:26:535 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-05 20:52:26:604 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-05 20:52:26:615 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+=====================================================================================
+2025-03-29 21:37:51:145 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-03-29 21:37:51:145 => [                                                    main.cpp, 00125] => System is server:No
+2025-03-29 21:37:51:145 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-03-29 21:37:51:145 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-03-29 21:37:51:191 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-03-29 21:37:52:060 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:37:52:125 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:37:52:127 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:37:54:017 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:37:54:027 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:37:54:027 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:38:41:741 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:38:41:799 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:38:43:188 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:38:44:993 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:38:45:000 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:38:45:000 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:41:58:856 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:41:58:915 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:41:58:921 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:42:13:022 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:42:13:078 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:42:13:080 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:42:14:786 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:42:14:793 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:42:14:793 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:43:21:626 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:43:21:689 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:43:21:696 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:43:26:466 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:43:26:525 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:43:26:528 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:43:28:625 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:43:28:631 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:43:28:631 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:46:25:862 => [                                  kbatchcommandexecutive.cpp, 01415] => ChangePartitionPrimary DiskIndex:1 PartitionIndex:1 Primary:0
+2025-03-29 21:46:27:141 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-03-29 21:46:27:142 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-03-29 21:46:27:142 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-03-29 21:46:27:143 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-03-29 21:46:29:143 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:46:29:196 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:46:29:200 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:46:30:979 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:46:30:986 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:46:30:986 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:46:48:816 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:46:48:868 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:46:48:875 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:46:56:589 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:46:56:642 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:46:56:644 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:46:58:371 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:46:58:377 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:46:58:377 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:47:36:894 => [                                  kbatchcommandexecutive.cpp, 01415] => ChangePartitionPrimary DiskIndex:1 PartitionIndex:1 Primary:1
+2025-03-29 21:47:38:145 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-03-29 21:47:38:147 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-03-29 21:47:38:147 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-03-29 21:47:38:147 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-03-29 21:47:40:357 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:47:40:411 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:47:40:413 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:47:42:191 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:47:42:198 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:47:42:198 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:48:05:856 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:48:05:910 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:48:05:917 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:49:36:314 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:49:36:377 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:49:36:384 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:50:03:845 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:50:03:898 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:50:03:905 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:50:37:535 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:50:37:590 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:50:37:592 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:50:38:564 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:50:38:571 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:50:38:571 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:51:00:196 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:00:250 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:00:257 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:03:290 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:03:343 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:03:349 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:04:314 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:04:365 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:04:370 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:04:567 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:04:620 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:04:623 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:51:09:361 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=1117 LBA=67828 requiredBytes:524288
+2025-03-29 21:51:09:361 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=55 LBA=61684 requiredBytes:32256
+2025-03-29 21:51:09:361 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=55 LBA=121288 requiredBytes:32768
+2025-03-29 21:51:09:361 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=55 LBA=121288 requiredBytes:32256
+2025-03-29 21:51:09:361 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:51:09:369 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:09:369 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:51:09:618 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:09:672 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:09:678 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:10:625 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:10:679 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:10:685 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:10:897 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:10:954 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:10:956 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:51:11:953 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:51:11:958 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:11:958 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:51:32:329 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:32:389 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:32:390 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:51:33:679 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:51:33:688 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:51:33:688 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-03-29 21:51:58:770 => [                                  kbatchcommandexecutive.cpp, 01415] => MountPartition DiskIndex:1 PartitionIndex:1 letter:68
+2025-03-29 21:51:58:795 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-03-29 21:51:58:844 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-03-29 21:51:59:142 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-03-29 21:52:00:954 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-03-29 21:52:00:963 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-03-29 21:52:00:963 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+=====================================================================================
+2025-05-05 14:03:17:001 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-05-05 14:03:17:001 => [                                                    main.cpp, 00125] => System is server:No
+2025-05-05 14:03:17:001 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-05-05 14:03:17:001 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-05-05 14:03:17:050 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-05-05 14:03:17:999 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-05-05 14:03:18:062 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-05-05 14:03:18:066 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:1912,255,63, total sectors: 30720000, bytes per sector = 512
+2025-05-05 14:03:19:013 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-05-05 14:03:19:013 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-05-05 14:07:15:461 => [                                  kbatchcommandexecutive.cpp, 01415] => WipeDisk DiskIndex:1 PartitionIndex:1 StartingLba:64 SectorsCount:30719936 WipingMethod:0
+2025-05-05 14:07:15:462 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-05-05 14:07:15:471 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-05-05 14:07:15:471 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-05-05 14:07:15:474 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-05-05 14:22:59:288 => [                                  kbatchcommandexecutive.cpp, 01415] => MountPartition DiskIndex:1 PartitionIndex:1 letter:69
+2025-05-05 14:22:59:294 => [                                  kbatchcommandexecutive.cpp, 01415] => ChangePartitionID DiskIndex:1 PartitionIndex:1 NewPartitionID:7 NewTypeId=0~0~0~0
+2025-05-05 14:22:59:345 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-05-05 14:22:59:359 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-05-05 14:22:59:359 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-05-05 14:22:59:362 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-05-05 14:22:59:373 => [                                  kbatchcommandexecutive.cpp, 01415] => FormatPartition DiskIndex:1 PartitionIndex:1 FsType:11 ClusterSize:128 Label:"SDHC"
+2025-05-05 14:22:59:406 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-05-05 14:22:59:406 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-05-05 14:22:59:406 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-05-05 14:22:59:407 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-05-05 14:22:59:715 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-05-05 14:22:59:781 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-05-05 14:22:59:785 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:1912,255,63, total sectors: 30720000, bytes per sector = 512
+2025-05-05 14:22:59:922 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-05-05 14:22:59:922 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+=====================================================================================
+2025-06-06 11:58:45:388 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-06 11:58:45:388 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-06 11:58:45:388 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-06 11:58:45:388 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 11:58:45:429 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 11:58:46:299 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 11:58:46:365 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 11:58:46:739 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 11:58:46:872 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v115w USB, CHS:1961,255,63, total sectors: 31506432, bytes per sector = 512
+2025-06-06 11:58:46:885 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 11:58:46:885 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 11:58:46:885 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:00:59:948 => [                                  kbatchcommandexecutive.cpp, 01415] => WipeDisk DiskIndex:2 PartitionIndex:0 StartingLba:34 SectorsCount:31506365 WipingMethod:2
+2025-06-06 12:02:07:787 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:02:07:849 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:02:08:224 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:02:08:356 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v115w USB, CHS:1961,255,63, total sectors: 31506432, bytes per sector = 512
+2025-06-06 12:02:08:364 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:02:08:364 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:02:08:364 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:02:41:120 => [                                  kbatchcommandexecutive.cpp, 01415] => WipeDisk DiskIndex:2 PartitionIndex:0 StartingLba:34 SectorsCount:31506365 WipingMethod:0
+2025-06-06 12:03:51:158 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:03:51:218 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:03:51:593 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:03:51:730 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v115w USB, CHS:1961,255,63, total sectors: 31506432, bytes per sector = 512
+2025-06-06 12:03:51:738 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:03:51:738 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:03:51:738 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:04:15:522 => [                                  kbatchcommandexecutive.cpp, 01415] => CreatePartition DiskIndex:2 StartingOffset:2048 PartitionLength:31502336 PartTypeId:7 FsType:7 ClusterSize:2 Label:"Project Heinzle" Letter:68 Active:0 Primary:1 BootVolume:0 SystemVolume:0 GptPartitionType:0
+2025-06-06 12:04:29:248 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:04:29:311 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:04:29:316 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:04:29:463 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v115w USB, CHS:1961,255,63, total sectors: 31506432, bytes per sector = 512
+2025-06-06 12:04:29:666 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:04:29:673 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:04:29:673 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:04:29:673 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+=====================================================================================
+2025-06-06 12:16:38:375 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-06 12:16:38:376 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-06 12:16:38:376 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-06 12:16:38:376 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 12:16:38:436 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 12:16:38:911 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:16:38:972 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:16:38:976 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:16:39:107 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v212w USB, CHS:3773,255,63, total sectors: 60628992, bytes per sector = 512
+2025-06-06 12:16:39:393 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:16:39:400 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:16:39:400 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:16:39:400 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:17:57:149 => [                                  kbatchcommandexecutive.cpp, 01415] => WipeDisk DiskIndex:2 PartitionIndex:1 StartingLba:2048 SectorsCount:60626944 WipingMethod:0
+2025-06-06 12:17:57:167 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-06-06 12:17:57:356 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-06-06 12:17:57:356 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-06-06 12:17:57:357 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-06-06 12:19:04:068 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:19:04:127 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:19:04:431 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:19:04:565 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v212w USB, CHS:3773,255,63, total sectors: 60628992, bytes per sector = 512
+2025-06-06 12:19:04:573 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:19:04:580 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:19:04:580 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:19:04:580 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:19:15:258 => [                                  kbatchcommandexecutive.cpp, 01415] => FormatPartition DiskIndex:2 PartitionIndex:1 FsType:7 ClusterSize:8 Label:""
+2025-06-06 12:19:15:332 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-06-06 12:19:15:333 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-06-06 12:19:15:333 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-06-06 12:19:15:333 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-06-06 12:19:52:798 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:19:52:857 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:19:53:232 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:19:53:368 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v212w USB, CHS:3773,255,63, total sectors: 60628992, bytes per sector = 512
+2025-06-06 12:19:53:728 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:19:53:735 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:19:53:735 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:19:53:735 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:21:27:127 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:21:27:188 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:21:27:192 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:21:27:347 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:21:27:348 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:22:28:669 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:22:28:732 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:22:28:736 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:22:28:860 => [                                          kvolumemanager.cpp, 00227] => Disk2, hp v115w USB, CHS:1961,255,63, total sectors: 31506432, bytes per sector = 512
+2025-06-06 12:22:29:519 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:22:29:525 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:22:29:525 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:22:29:525 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:23:10:512 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:23:10:574 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:23:10:578 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:23:10:728 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:23:10:728 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:23:39:175 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:23:39:249 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:23:39:254 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:23:39:377 => [                                          kvolumemanager.cpp, 00227] => Disk2, PHILIPS USB, CHS:1912,255,63, total sectors: 30720000, bytes per sector = 512
+2025-06-06 12:23:39:488 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:23:39:495 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:23:39:495 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:23:39:495 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:23:39:821 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:23:39:889 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:23:39:893 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:23:40:042 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:23:40:042 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:23:43:101 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:23:43:165 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:23:43:169 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:23:43:293 => [                                          kvolumemanager.cpp, 00227] => Disk2, PHILIPS USB, CHS:1912,255,63, total sectors: 30720000, bytes per sector = 512
+2025-06-06 12:23:43:415 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:23:43:423 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:23:43:423 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:23:43:423 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:23:43:992 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:23:44:058 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:23:44:073 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:23:44:216 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:23:44:216 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:23:47:522 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:23:47:604 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:23:47:608 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:23:47:731 => [                                          kvolumemanager.cpp, 00227] => Disk2, PHILIPS USB, CHS:1912,255,63, total sectors: 30720000, bytes per sector = 512
+2025-06-06 12:23:47:845 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 12:23:47:853 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:23:47:854 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 12:23:47:854 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 12:25:59:189 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 12:25:59:254 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 12:25:59:258 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 12:25:59:406 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 12:25:59:406 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 13:09:59:948 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 13:10:00:010 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 13:10:00:196 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 13:10:00:381 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 13:10:00:532 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 13:10:00:544 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 13:10:00:544 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 13:10:00:544 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 13:10:29:540 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 13:10:29:603 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 13:10:29:610 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 13:10:29:745 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 13:10:30:176 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 13:10:30:181 => [                                             dynamicdisk.cpp, 00268] => Invalid private header in DiskGroup[].
+2025-06-06 13:10:30:182 => [                                             dynamicdisk.cpp, 00268] => Invalid private header in DiskGroup[].
+2025-06-06 13:10:30:183 => [                                             dynamicdisk.cpp, 00268] => Invalid private header in DiskGroup[].
+2025-06-06 13:10:30:393 => [                                            kfullscandlg.cpp, 00238] => Scan started at:15:10:30
+=====================================================================================
+2025-06-06 14:07:21:730 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-06 14:07:21:730 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-06 14:07:21:730 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-06 14:07:21:730 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 14:07:21:777 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 14:07:22:520 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:07:22:589 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:07:22:963 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:07:25:110 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:07:25:240 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:07:25:247 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:07:25:247 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:07:25:247 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:08:49:514 => [                                  kbatchcommandexecutive.cpp, 01415] => WipeDisk DiskIndex:2 PartitionIndex:1 StartingLba:2048 SectorsCount:312579760 WipingMethod:0
+2025-06-06 14:08:49:517 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-06-06 14:08:49:518 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-06-06 14:08:49:518 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-06-06 14:08:49:518 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+=====================================================================================
+2025-06-06 14:40:45:015 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-06 14:40:45:015 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-06 14:40:45:015 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-06 14:40:45:015 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 14:40:45:057 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 14:40:45:815 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:40:45:881 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:40:45:885 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:40:46:012 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:40:46:376 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:40:46:392 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:40:46:392 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:40:46:392 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:41:05:782 => [                                  kbatchcommandexecutive.cpp, 01415] => FormatPartition DiskIndex:2 PartitionIndex:1 FsType:7 ClusterSize:8 Label:"Project Heinzle"
+2025-06-06 14:41:05:784 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-06-06 14:41:05:785 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-06-06 14:41:05:785 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-06-06 14:41:05:786 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-06-06 14:41:07:691 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:41:07:749 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:41:07:754 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:41:07:885 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:41:07:996 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:41:08:003 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:41:08:003 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:41:08:003 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:41:28:088 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:41:28:148 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:41:28:152 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:41:28:278 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:41:28:278 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:41:43:776 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:41:43:844 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:41:43:848 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:41:43:967 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:41:44:086 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:41:44:093 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:41:44:093 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:41:44:093 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:42:34:285 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:42:34:351 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:42:34:640 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:42:34:772 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:42:35:210 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:42:35:217 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:42:35:217 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:42:35:217 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:42:40:268 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:42:40:326 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:42:40:331 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:42:40:489 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:42:40:489 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:42:45:195 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:42:45:253 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:42:45:257 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:42:45:400 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:42:45:525 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:42:45:532 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:42:45:532 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:42:45:532 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:42:48:678 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:42:48:741 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:42:48:746 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:42:48:888 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:42:49:018 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:42:49:025 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:42:49:025 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:42:49:025 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:42:50:431 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:42:50:489 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:42:50:493 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:42:50:651 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:42:50:651 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:43:06:180 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:43:06:240 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:43:06:245 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-06 14:43:06:368 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:43:06:493 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:43:06:499 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:43:06:500 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:43:06:500 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:43:45:838 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:43:45:899 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:43:47:801 => [                                          kvolumemanager.cpp, 00227] => Disk2, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:43:47:915 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-06 14:43:47:922 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:43:47:922 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-06 14:43:57:096 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:43:57:155 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:43:57:163 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:44:02:372 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:44:02:436 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:44:02:442 => [                                          kvolumemanager.cpp, 00227] => Disk1, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2025-06-06 14:44:02:552 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-06-06 14:44:02:559 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:44:02:559 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+=====================================================================================
+2025-06-06 14:59:19:882 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-06 14:59:19:882 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-06 14:59:19:882 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-06 14:59:19:882 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 14:59:19:928 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 14:59:20:650 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:59:20:710 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:59:20:711 => [                                          kvolumemanager.cpp, 00227] => Disk1, TOSHIBA MQ01ABD050 USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 14:59:20:987 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-06-06 14:59:20:993 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:59:20:993 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 14:59:53:852 => [                                  kbatchcommandexecutive.cpp, 01415] => FormatPartition DiskIndex:1 PartitionIndex:1 FsType:7 ClusterSize:2 Label:"Project Heinzle"
+2025-06-06 14:59:53:852 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2025-06-06 14:59:55:707 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2025-06-06 14:59:55:707 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2025-06-06 14:59:55:709 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2025-06-06 14:59:57:665 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 14:59:57:721 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 14:59:57:749 => [                                          kvolumemanager.cpp, 00227] => Disk1, TOSHIBA MQ01ABD050 USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 14:59:58:845 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-06-06 14:59:58:851 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 14:59:58:851 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+=====================================================================================
+2025-06-06 15:02:13:011 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-06 15:02:13:011 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-06 15:02:13:011 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-06 15:02:13:011 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 15:02:13:050 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-06 15:02:13:493 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:02:13:555 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:02:13:702 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:02:15:704 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:02:17:742 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:02:19:780 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:02:19:780 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 15:02:19:817 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:02:21:819 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:02:21:826 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:02:21:826 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 15:03:44:841 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:03:44:902 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:03:44:908 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:03:52:805 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:03:52:867 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:03:52:872 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:03:53:814 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:03:53:875 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:03:53:879 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:04:22:006 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:04:22:065 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:04:22:222 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:24:223 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:26:261 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:26:262 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=433 LBA=0 requiredBytes:512
+2025-06-06 15:04:26:262 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 15:04:26:262 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=433 LBA=0 requiredBytes:512
+2025-06-06 15:04:26:262 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=433 LBA=0 requiredBytes:512
+2025-06-06 15:04:26:269 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:04:26:269 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 15:04:27:320 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:04:27:389 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:04:27:394 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:04:29:660 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:04:29:718 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:04:29:842 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:29:843 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:29:844 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:29:846 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:29:856 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 15:04:29:858 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:29:858 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:04:29:866 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:04:29:866 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 15:04:32:345 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:04:32:405 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:04:32:411 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:05:01:351 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:05:01:407 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:05:01:551 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:05:03:553 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:05:05:590 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:05:07:628 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:05:07:628 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 15:05:07:666 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:05:09:669 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:05:09:675 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:05:09:675 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 15:08:11:447 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:08:11:504 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:08:11:510 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:08:59:380 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:08:59:440 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:08:59:582 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:01:584 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:03:628 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:05:666 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:05:666 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 15:09:05:704 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:07:705 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:07:711 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:09:07:711 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 15:09:31:965 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:09:32:023 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:09:32:029 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:09:45:220 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:09:45:280 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:09:45:430 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:47:431 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:49:478 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:51:514 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:51:514 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2025-06-06 15:09:51:552 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:53:554 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=5 LBA=0 requiredBytes:512
+2025-06-06 15:09:53:560 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-06 15:09:53:560 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-06 15:10:53:684 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-06 15:10:53:741 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-06 15:10:53:747 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+=====================================================================================
+2025-06-12 09:51:30:860 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-12 09:51:30:860 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-12 09:51:30:860 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-12 09:51:30:860 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 09:51:30:914 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 09:51:31:819 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 09:51:31:880 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 09:51:31:884 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 09:51:32:022 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 09:51:32:022 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 09:51:50:115 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 09:51:50:179 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 09:51:50:260 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 09:51:50:571 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 09:51:52:263 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 09:51:52:271 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 09:51:52:271 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 09:51:52:271 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-12 09:51:59:533 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 09:51:59:606 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 09:51:59:664 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 09:52:01:390 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 09:52:01:399 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 09:52:01:399 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-12 09:52:02:121 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 09:52:02:225 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 09:52:02:229 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 09:52:02:354 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 09:52:04:080 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 09:52:04:087 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 09:52:04:087 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 09:52:04:087 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-12 09:52:33:975 => [                                  kbatchcommandexecutive.cpp, 01415] => MountPartition DiskIndex:2 PartitionIndex:1 letter:68
+2025-06-12 09:52:34:012 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 09:52:34:073 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 09:52:34:357 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 09:52:34:556 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 09:52:36:978 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 09:52:36:995 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 09:52:36:995 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 09:52:36:995 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+=====================================================================================
+2025-06-12 14:43:51:614 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-12 14:43:51:614 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-12 14:43:51:614 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-12 14:43:51:614 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 14:43:51:662 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 14:43:52:411 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 14:43:52:470 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 14:43:52:475 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 14:43:52:604 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 14:43:54:392 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 14:43:54:399 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 14:43:54:399 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 14:43:54:399 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-12 14:44:16:174 => [                                  kbatchcommandexecutive.cpp, 01415] => MountPartition DiskIndex:2 PartitionIndex:1 letter:0
+2025-06-12 14:44:16:206 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 14:44:16:270 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 14:44:16:275 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 14:44:16:425 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 14:44:18:161 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 14:44:18:169 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 14:44:18:169 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 14:44:18:169 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+=====================================================================================
+2025-06-12 15:05:45:970 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-12 15:05:45:970 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-12 15:05:45:970 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-12 15:05:45:970 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 15:05:46:012 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 15:05:46:518 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 15:05:46:578 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 15:05:46:582 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 15:05:46:712 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 15:05:48:577 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 15:05:48:584 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 15:05:48:584 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 15:05:48:584 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-12 15:06:45:769 => [                                  kbatchcommandexecutive.cpp, 01415] => MountPartition DiskIndex:2 PartitionIndex:1 letter:68
+2025-06-12 15:06:45:796 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 15:06:45:857 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 15:06:46:149 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 15:06:47:208 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 15:06:48:958 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 15:06:48:965 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 15:06:48:965 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 15:06:48:965 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+2025-06-12 15:08:50:019 => [                                  kbatchcommandexecutive.cpp, 01415] => ActivePartition DiskIndex:2 PartitionIndex:1 Active:1
+2025-06-12 15:08:51:799 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 15:08:51:854 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 15:08:51:860 => [                                          kvolumemanager.cpp, 00227] => Disk1, Multiple Card  Reader USB, CHS:239,255,63, total sectors: 3842048, bytes per sector = 512
+2025-06-12 15:08:51:993 => [                                          kvolumemanager.cpp, 00227] => Disk2, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 15:08:53:743 => [                                          kvolumemanager.cpp, 00248] => Disk2 set alignmentFactor =AlignToMB
+2025-06-12 15:08:53:751 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 15:08:53:751 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 15:08:53:751 => [                                             dynamicdisk.cpp, 00215] => Disk2 is not a dynamic disk.
+=====================================================================================
+2025-06-12 16:32:20:293 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2025-06-12 16:32:20:293 => [                                                    main.cpp, 00125] => System is server:No
+2025-06-12 16:32:20:293 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2025-06-12 16:32:20:293 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 16:32:20:347 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2025-06-12 16:32:21:233 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:32:21:293 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:32:21:300 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:32:24:910 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:32:24:969 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:32:24:976 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:32:31:193 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:32:31:252 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:32:31:254 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 16:32:33:940 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-06-12 16:32:33:948 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:32:33:948 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 16:35:04:961 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:35:05:034 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:35:05:042 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:35:43:272 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:35:43:355 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:35:43:362 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 16:35:46:906 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-06-12 16:35:46:913 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:35:46:913 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2025-06-12 16:36:51:602 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:36:51:660 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:36:51:667 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:42:16:709 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2025-06-12 16:42:16:776 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2025-06-12 16:42:16:784 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST925031 5AS USB, CHS:30401,255,63, total sectors: 488397168, bytes per sector = 512
+2025-06-12 16:42:18:766 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2025-06-12 16:42:18:775 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2025-06-12 16:42:18:775 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+=====================================================================================
+2026-03-31 18:14:20:561 => [                                                    main.cpp, 00124] => OS MajorVer:10 MiniorVer:0 ServicePack:0
+2026-03-31 18:14:20:561 => [                                                    main.cpp, 00125] => System is server:No
+2026-03-31 18:14:20:561 => [                                                    main.cpp, 00126] => Software is 64 bit:Yes
+2026-03-31 18:14:20:561 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2026-03-31 18:14:20:624 => [                                                 idriver.cpp, 00613] => Copying 64 bit driver.
+2026-03-31 18:14:21:496 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:14:21:576 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:14:21:686 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:512
+2026-03-31 18:14:21:686 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:512
+2026-03-31 18:14:21:686 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:512
+2026-03-31 18:14:21:686 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:512
+2026-03-31 18:14:21:686 => [                                          kvolumemanager.cpp, 00227] => Disk1, ST950042 0AS USB, CHS:60801,255,63, total sectors: 976773168, bytes per sector = 512
+2026-03-31 18:14:21:686 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:512
+2026-03-31 18:14:21:686 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:512
+2026-03-31 18:14:21:914 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:14:21:914 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2026-03-31 18:16:36:545 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:65536
+2026-03-31 18:16:36:545 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=0 requiredBytes:32256
+2026-03-31 18:16:36:558 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=128 requiredBytes:65536
+2026-03-31 18:16:36:558 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=128 requiredBytes:32256
+2026-03-31 18:16:36:558 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=256 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=256 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=384 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=384 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=512 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=512 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=640 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=640 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=768 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=768 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=896 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=896 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1024 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1024 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1152 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1152 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1280 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1280 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1408 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1408 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1536 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1536 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1664 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1664 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1792 requiredBytes:65536
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1792 requiredBytes:32256
+2026-03-31 18:16:36:561 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1920 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=1920 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2048 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2048 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2176 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2176 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2304 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2304 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2432 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2432 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2560 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2560 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2688 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2688 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2816 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2816 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2944 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=2944 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3072 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3072 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3200 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3200 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3328 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3328 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3456 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3456 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3584 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3584 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3712 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3712 requiredBytes:32256
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3840 requiredBytes:65536
+2026-03-31 18:16:36:577 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3840 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3968 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=3968 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4096 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4096 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4224 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4224 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4352 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4352 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4480 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4480 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4608 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4608 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4736 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4736 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4864 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4864 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4992 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=4992 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5120 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5120 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5248 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5248 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5376 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5376 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5504 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5504 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5632 requiredBytes:65536
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5632 requiredBytes:32256
+2026-03-31 18:16:36:592 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5760 requiredBytes:65536
+2026-03-31 18:16:36:608 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5760 requiredBytes:32256
+2026-03-31 18:16:36:608 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5888 requiredBytes:65536
+2026-03-31 18:16:36:608 => [                                                   kdisk.cpp, 00104] => Failed to read disk: errCode=21 LBA=5888 requiredBytes:32256
+2026-03-31 18:20:20:077 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:20:20:173 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:20:20:183 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:20:21:450 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:20:21:540 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:20:22:030 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:20:38:926 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:20:39:025 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:20:39:037 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:22:50:473 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:22:50:555 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:22:50:559 => [                                          kvolumemanager.cpp, 00227] => Disk1, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2026-03-31 18:22:50:797 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2026-03-31 18:22:51:287 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:22:51:287 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2026-03-31 18:24:03:136 => [                                  kbatchcommandexecutive.cpp, 01415] => FormatPartition DiskIndex:1 PartitionIndex:1 FsType:11 ClusterSize:64 Label:"Project Hei"
+2026-03-31 18:24:04:727 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2026-03-31 18:24:04:727 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2026-03-31 18:24:04:727 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2026-03-31 18:24:04:727 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2026-03-31 18:24:06:857 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:24:06:937 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:24:06:952 => [                                          kvolumemanager.cpp, 00227] => Disk1, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2026-03-31 18:24:08:052 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2026-03-31 18:24:08:547 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:24:08:547 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2026-03-31 18:24:23:423 => [                                  kbatchcommandexecutive.cpp, 01415] => ChangePartitionPrimary DiskIndex:1 PartitionIndex:1 Primary:0
+2026-03-31 18:24:23:425 => [                                                 kvolume.cpp, 00486] => Locking volume...
+2026-03-31 18:24:23:427 => [                                                 kvolume.cpp, 00491] => Succeed to lock volume.
+2026-03-31 18:24:23:427 => [                                                 kvolume.cpp, 00506] => Dismounting volume...
+2026-03-31 18:24:23:427 => [                                                 kvolume.cpp, 00511] => Succeed to dismount volume.
+2026-03-31 18:24:24:875 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:24:24:982 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:24:24:982 => [                                          kvolumemanager.cpp, 00227] => Disk1, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2026-03-31 18:24:26:127 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2026-03-31 18:24:26:610 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:24:26:610 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
+2026-03-31 18:24:42:189 => [                                  kbatchcommandexecutive.cpp, 01415] => MountPartition DiskIndex:1 PartitionIndex:1 letter:70
+2026-03-31 18:24:42:219 => [                                          kvolumemanager.cpp, 00227] => Disk0, NVMe WDC PC SN520 SDAPNUW-512G-1006, CHS:62260,255,63, total sectors: 1000215216, bytes per sector = 512
+2026-03-31 18:24:42:304 => [                                          kvolumemanager.cpp, 00248] => Disk0 set alignmentFactor =AlignToMB
+2026-03-31 18:24:42:539 => [                                          kvolumemanager.cpp, 00227] => Disk1, WDC WD16 00BEVT-22ZCT0 USB, CHS:19457,255,63, total sectors: 312581808, bytes per sector = 512
+2026-03-31 18:24:44:485 => [                                          kvolumemanager.cpp, 00248] => Disk1 set alignmentFactor =AlignToMB
+2026-03-31 18:24:44:967 => [                                             dynamicdisk.cpp, 00215] => Disk0 is not a dynamic disk.
+2026-03-31 18:24:44:967 => [                                             dynamicdisk.cpp, 00215] => Disk1 is not a dynamic disk.
